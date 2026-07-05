@@ -1,0 +1,164 @@
+/*==================================================
+    RESET
+==================================================*/
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    width:100%;
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:#F8F5EF;
+
+    color:#2C2C2C;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+}
+
+/*==================================================
+    ROOT
+==================================================*/
+
+:root{
+
+    --primary:#163E8C;
+
+    --gold:#C9A45A;
+
+    --paper:#F8F5EF;
+
+    --paper-dark:#F2ECE3;
+
+    --text:#2F2F2F;
+
+    --white:#FFFFFF;
+
+    --shadow:
+        0 20px 60px rgba(0,0,0,.10);
+
+}
+
+/*==================================================
+    APP
+==================================================*/
+
+#app{
+
+    width:100%;
+
+    min-height:100vh;
+
+    position:relative;
+
+}
+
+/*==================================================
+    GLOBAL
+==================================================*/
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/*==================================================
+    ENGINE LAYERS
+==================================================*/
+
+#loading,
+#transition,
+#particles,
+#music-player,
+#modal-root,
+#toast-root{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+#loading{
+
+    z-index:99999;
+
+}
+
+#transition{
+
+    z-index:9999;
+
+}
+
+#particles{
+
+    z-index:20;
+
+}
+
+#music-player{
+
+    z-index:200;
+
+}
+
+#modal-root{
+
+    z-index:500;
+
+}
+
+#toast-root{
+
+    z-index:600;
+
+}

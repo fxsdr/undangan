@@ -1,0 +1,286 @@
+/*==================================================
+    INITIAL
+==================================================*/
+
+[data-anim]{
+
+    opacity:0;
+
+    will-change:
+        transform,
+        opacity;
+
+}
+
+/*==================================================
+    FADE
+==================================================*/
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(-50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateX(-50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateX(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+/*==================================================
+    ZOOM
+==================================================*/
+
+@keyframes zoom{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+/*==================================================
+    FLOAT
+==================================================*/
+
+@keyframes floating{
+
+    0%{
+
+        transform:
+            translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+/*==================================================
+    ROTATE
+==================================================*/
+
+@keyframes rotateSlow{
+
+    from{
+
+        transform:
+            rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+            rotate(360deg);
+
+    }
+
+}
+
+/*==================================================
+    ACTIVE
+==================================================*/
+
+.anim-fade{
+
+    animation:
+        fade
+        .8s
+        forwards;
+
+}
+
+.anim-up{
+
+    animation:
+        fadeUp
+        .8s
+        forwards;
+
+}
+
+.anim-down{
+
+    animation:
+        fadeDown
+        .8s
+        forwards;
+
+}
+
+.anim-left{
+
+    animation:
+        fadeLeft
+        .8s
+        forwards;
+
+}
+
+.anim-right{
+
+    animation:
+        fadeRight
+        .8s
+        forwards;
+
+}
+
+.anim-zoom{
+
+    animation:
+        zoom
+        .9s
+        forwards;
+
+}
+
+.anim-float{
+
+    animation:
+        floating
+        5s
+        ease-in-out
+        infinite;
+
+}
+
+.anim-rotate{
+
+    animation:
+        rotateSlow
+        30s
+        linear
+        infinite;
+
+}
+
+/*==================================================
+    DELAY
+==================================================*/
+
+.delay-1{animation-delay:.2s;}
+.delay-2{animation-delay:.4s;}
+.delay-3{animation-delay:.6s;}
+.delay-4{animation-delay:.8s;}
+.delay-5{animation-delay:1s;}
